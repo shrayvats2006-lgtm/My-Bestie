@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💕</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffd6e8, #cce7ff, #fff1c1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Comic Sans MS', 'Arial', sans-serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 35px 40px;
+      border-radius: 30px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: pop 1.5s ease;
+      max-width: 360px;
+      position: relative;
+    }
+
+    h1 {
+      color: #ff6fae;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #444;
+      line-height: 1.7;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff6fae;
+      font-size: 20px;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .heart:nth-child(2) { left: 80%; animation-delay: 2s; }
+    .heart:nth-child(3) { left: 50%; animation-delay: 4s; }
+
+    @keyframes float {
+      0% { bottom: -20px; opacity: 0; }
+      50% { opacity: 1; }
+      100% { bottom: 110%; opacity: 0; }
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(45deg, #ff6fae, #ff9bd5);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.7); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="heart">💖</div>
+  <div class="heart">💗</div>
+  <div class="heart">💞</div>
+
+  <div class="card">
+    <h1>Heyyy You 🥰</h1>
+    <p>
+      Bas ek choti si baat bolni thi 💫<br><br>
+      Tum bohot **cute** ho 🧸<br>
+      Tumhari smile duniya ko better bana deti hai 🌸<br>
+      Aur tum meri life ka<br>
+      sabse **special** part ho 💖
+    </p>
+
+    <button onclick="showLove()">Tap karo 😚</button>
+  </div>
+
+  <script>
+    function showLove() {
+      alert("Aaj bhi tumhari wajah se kisi ko smile mili 😊💖");
+    }
+  </script>
+
+</body>
+</html>
